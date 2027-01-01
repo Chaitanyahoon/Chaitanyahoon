@@ -1,12 +1,9 @@
 <!-- Chaitanya Patil — White Room Subject File -->
 
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Chaitanya Patil — White Room Subject File" />
+  <img src="assets/hero-cinematic.png" width="100%" alt="Chaitanya Patil — White Room Subject File" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=18&pause=1400&color=9EC3DF&center=true&vCenter=true&width=640&lines=turning+complex+systems+into+calm+software.;React+%C3%97+Spring+Boot+%C3%97+TypeScript.;currently%3A+AI+agents." />
-</p>
 
 <table>
   <tr>
