@@ -18,17 +18,15 @@
   <strong>Full Stack Developer — React × Spring Boot × ASP.NET Core × TypeScript</strong>
 </p>
 
----
-
-## About
-
-Fresher full-stack developer. 2 internships, 9+ shipped projects, a live agency.
-I build real things, quietly.
-
-- Shipped: a live street food platform, a real-time music app, a scam detection engine, a published npm package
-- Currently: AI agents — LangChain, LangGraph, RAG, FastAPI
-- Founder of [Planthesia](https://planthesia.in) — boutique digital engineering studio, Pune
-- Pune, Maharashtra · Open to full-time roles & collaborations
+```yaml
+name: Chaitanya Patil
+role: Full Stack Developer
+based: Pune, Maharashtra
+studio: Planthesia — founder
+shipped: 9+ projects, 2 internships
+currently: AI agents — LangChain, LangGraph, RAG, FastAPI
+open_to: full-time roles, collaborations
+```
 
 ## Featured Projects
 
@@ -49,15 +47,43 @@ I build real things, quietly.
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,java,spring,dotnet,cs,ts,js,nodejs,nextjs,python,mongodb,mysql,redis,docker,tailwind,figma,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,java,spring,dotnet,cs&theme=dark" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,python,mongodb,mysql,redis,docker,figma,git&theme=dark" />
 </p>
 
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-k4xr.vercel.app/api?username=chaitanyahoon&show_icons=true&hide_border=true&title_color=D3A174&icon_color=D3A174&text_color=9AA7B4&bg_color=0D1117&rank_icon=github" width="51%" />
-  <img src="https://github-readme-stats-k4xr.vercel.app/api/top-langs/?username=chaitanyahoon&layout=compact&hide_border=true&title_color=D3A174&text_color=9AA7B4&bg_color=0D1117" width="39%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=chaitanyahoon&show_icons=true&hide_border=true&title_color=D3A174&icon_color=D3A174&text_color=9AA7B4&bg_color=0D1117&rank_icon=github" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=chaitanyahoon&show_icons=true&hide_border=true&title_color=B98C67&icon_color=B98C67&text_color=3D2B1F&bg_color=F2ECE5&rank_icon=github" />
+    <img width="51%" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=chaitanyahoon&show_icons=true&hide_border=true&title_color=D3A174&icon_color=D3A174&text_color=9AA7B4&bg_color=0D1117&rank_icon=github" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=chaitanyahoon&layout=compact&hide_border=true&title_color=D3A174&text_color=9AA7B4&bg_color=0D1117" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=chaitanyahoon&layout=compact&hide_border=true&title_color=B98C67&text_color=3D2B1F&bg_color=F2ECE5" />
+    <img width="39%" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=chaitanyahoon&layout=compact&hide_border=true&title_color=D3A174&text_color=9AA7B4&bg_color=0D1117" />
+  </picture>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chaitanyahoon/Chaitanyahoon/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Chaitanyahoon/Chaitanyahoon/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Chaitanyahoon/Chaitanyahoon/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+<details>
+<summary>Currently exploring</summary>
+
+- Building AI Agents — LangChain, LangGraph, RAG pipelines
+- Python + FastAPI for backend AI services
+- LLM APIs, prompt engineering, Chroma vector store
+- Docker for containerized deployments
+
+</details>
 
 ---
 
@@ -71,3 +97,7 @@ I build real things, quietly.
 <blockquote align="center">
   "Precision is poetry — just written in code."
 </blockquote>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=70&section=footer" width="100%" />
+</p>
