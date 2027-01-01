@@ -7,7 +7,7 @@
     </linearGradient>
   </defs>
   <rect x="0" y="11" width="840" height="2" fill="url(#g)"/>
-  <circle cx="0" cy="12" r="3" fill="#D3A174">
+  <circle cx="0" cy="12" r="3" fill="#9EC3DF">
     <animate attributeName="cx" values="0;840;0" dur="7s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="7s" repeatCount="indefinite"/>
   </circle>
