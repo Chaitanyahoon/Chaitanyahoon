@@ -1,42 +1,45 @@
-<!-- Chaitanya Patil — GitHub Profile -->
+<!-- Chaitanya Patil — White Room Subject File -->
 
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=chaitanyahoon&style=flat-square&color=1F2937&label=profile+views" />
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Chaitanya Patil — White Room Subject File" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&pause=1300&color=9EC3DF&center=true&vCenter=true&width=680&lines=Nothing+extra.+Nothing+missing.;Building+calm%2C+deliberate+software.;React+%C3%97+Spring+Boot+%C3%97+TypeScript." />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=18&pause=1400&color=9EC3DF&center=true&vCenter=true&width=640&lines=turning+complex+systems+into+calm+software.;React+%C3%97+Spring+Boot+%C3%97+TypeScript.;currently%3A+AI+agents." />
 </p>
 
-<h1 align="center">Chaitanya Patil</h1>
+<table>
+  <tr>
+    <td width="38%" align="center">
+      <img src="assets/ayanokoji.gif" width="100%" alt="Ayanokoji" />
+      <br/>
+      <sub><code>SUBJECT · OBSERVED</code></sub>
+    </td>
+    <td width="62%" valign="top">
 
-<p align="center">
-  <em>turning complex systems into calm, understandable software</em>
-</p>
+### FILE 01 — SUBJECT
 
-<p align="center">
-  <strong>Full Stack Developer — React × Spring Boot × ASP.NET Core × TypeScript</strong>
-</p>
+| | |
+|---|---|
+| **Name** | Chaitanya Patil |
+| **Role** | Full-stack developer |
+| **Base** | Pune, Maharashtra |
+| **Affiliation** | Founder, [Planthesia](https://planthesia.in) |
+| **Record** | 2 internships · 9+ shipped projects |
+| **Direction** | AI agents — LangChain, LangGraph, RAG, FastAPI |
+| **Status** | Open to full-time roles & collaborations |
 
-<p align="center">
-  <img src="assets/ayanokoji.gif" width="320" alt="Ayanokoji" />
-</p>
+Fresher full-stack developer with a live agency. My ideal software is calm: **nothing extra, nothing missing.**
+
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
-## 🪶 About Me
-
-Fresher full-stack developer with 2 internships, 9+ shipped projects, and a live agency.
-My ideal software is calm: **nothing extra, nothing missing.**
-
-- Shipped: a live street food platform, a real-time music app, and a published npm package
-- Currently building toward AI Agent roles — LangChain, LangGraph, RAG, FastAPI
-- Founder of [Planthesia](https://planthesia.in) — boutique digital engineering studio, Pune
-- Pune, Maharashtra · Open to full-time roles & collaborations
-
-## 🚀 Featured Projects
+### FILE 02 — RECORD
 
 | Project | What it does | Stack | |
 |---|---|---|---|
@@ -45,17 +48,14 @@ My ideal software is calm: **nothing extra, nothing missing.**
 | **respekt** | Published npm middleware catching API contract and schema drift before production. 59 Vitest tests and a CLI. | Node.js · Zod · Vitest · TypeScript | [↗ npm](https://www.npmjs.com/package/respekt) |
 
 <p align="center">
+  <a href="https://github.com/Chaitanyahoon?tab=repositories"><img src="https://img.shields.io/badge/See_All_9%2B_Projects-1F2937?style=for-the-badge&logo=github&logoColor=9EC3DF"/></a>
+</p>
+
+<p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
-## 📖 Currently Exploring
-
-- Building AI Agents — LangChain, LangGraph, RAG pipelines
-- Python + FastAPI for backend AI services
-- LLM APIs, prompt engineering, Chroma vector store
-- Docker for containerized deployments
-
-## 🧰 Tech Stack
+### FILE 03 — ABILITIES
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,java,spring,dotnet,cs&theme=dark" />
@@ -63,11 +63,23 @@ My ideal software is calm: **nothing extra, nothing missing.**
   <img src="https://skillicons.dev/icons?i=nodejs,python,mongodb,mysql,redis,docker,figma,git&theme=dark" />
 </p>
 
+<details>
+<summary><strong>Currently exploring</strong></summary>
+
+<br/>
+
+- Building AI Agents — LangChain, LangGraph, RAG pipelines
+- Python + FastAPI for backend AI services
+- LLM APIs, prompt engineering, Chroma vector store
+- Docker for containerized deployments
+
+</details>
+
 <p align="center">
-  <img src="assets/ayanokoji.png" width="420" alt="Ayanokoji" />
+  <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
-## 📈 GitHub Stats
+### FILE 04 — EVIDENCE
 
 <p align="center">
   <picture>
@@ -83,12 +95,6 @@ My ideal software is calm: **nothing extra, nothing missing.**
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
-</p>
-
-## ⏳ Activity Insights
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=chaitanyahoon&hide_border=true&background=0D1117&currStreakLabel=9EC3DF&ring=5B7A99&fire=9EC3DF&sideLabels=5B7A99&dates=A8B8C8&currStreakNum=E8EDF2&sideNums=E8EDF2" />
 </p>
 
@@ -96,27 +102,15 @@ My ideal software is calm: **nothing extra, nothing missing.**
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=chaitanyahoon&bg_color=0D1117&color=9EC3DF&point=5B7A99&line=3A4A5C&area=true&hide_border=true" width="100%" />
 </p>
 
-## 🥇 Achievements
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=chaitanyahoon&theme=darkhub&no-frame=true&row=1&margin-w=10&title_color=9EC3DF&bg_color=0D1117" />
+  <img src="assets/ayanokoji.png" width="380" alt="Ayanokoji" />
 </p>
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
-## 🤝 Open to Collaborate
-
-I'm actively looking to contribute to interesting open source projects and collaborate with other developers. If you're building something in the **React / TypeScript / Spring Boot / AI Agents** space — or anything ambitious and purposeful — let's talk.
-
-<p align="center">
-  <a href="https://github.com/Chaitanyahoon?tab=repositories"><img src="https://img.shields.io/badge/Browse_My_Repos-1F2937?style=for-the-badge&logo=github&logoColor=9EC3DF"/></a>
-  <a href="https://chaitanyapatil.online/"><img src="https://img.shields.io/badge/View_Portfolio-5B7A99?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://planthesia.in"><img src="https://img.shields.io/badge/Planthesia_Studio-3A4A5C?style=for-the-badge&logo=firefox&logoColor=E8EDF2"/></a>
-</p>
-
-## 🌐 Connect With Me
+### FILE 05 — CONTACT
 
 <p align="center">
   <a href="https://discord.com/users/964173378896400425">
