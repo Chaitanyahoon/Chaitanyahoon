@@ -15,8 +15,6 @@
 <p align="center">
   <a href="https://streetbitego.vercel.app">StreetBite</a> ·
   <a href="https://openjam.fun">OpenJam</a> ·
-  <a href="https://scam-sentry.vercel.app">ScamSentry</a> ·
-  <a href="https://planthesia.in">Planthesia</a> ·
   <a href="https://www.npmjs.com/package/respekt">respekt</a>
 </p>
 
