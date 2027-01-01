@@ -67,13 +67,13 @@ My ideal software is calm: **nothing extra, nothing missing.**
 
 ### FILE 03 — ABILITIES
 
-<table align="center">
-  <tr>
-    <td align="center"><sub><strong>INTERFACE</strong></sub><br/><img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind&theme=dark" /><br/><sub>React · Next.js · TypeScript</sub></td>
-    <td align="center"><sub><strong>SYSTEMS</strong></sub><br/><img src="https://skillicons.dev/icons?i=java,spring,dotnet,nodejs&theme=dark" /><br/><sub>Spring Boot · ASP.NET Core · Node</sub></td>
-    <td align="center"><sub><strong>DATA &amp; TOOLS</strong></sub><br/><img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,docker,git&theme=dark" /><br/><sub>MySQL · MongoDB · Redis · Docker</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,java,spring&theme=dark" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,python,fastapi,mysql,mongodb,redis,firebase&theme=dark" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,figma,vscode,postman,linux,vercel&theme=dark" />
+</p>
 
 <details>
 <summary><strong>Currently exploring — AI agents</strong></summary>
