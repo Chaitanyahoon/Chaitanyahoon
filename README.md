@@ -26,7 +26,7 @@
   <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
-## About
+## 🪶 About Me
 
 Fresher full-stack developer with 2 internships, 9+ shipped projects, and a live agency.
 My ideal software is calm: **nothing extra, nothing missing.**
@@ -36,7 +36,7 @@ My ideal software is calm: **nothing extra, nothing missing.**
 - Founder of [Planthesia](https://planthesia.in) — boutique digital engineering studio, Pune
 - Pune, Maharashtra · Open to full-time roles & collaborations
 
-## Featured Projects
+## 🚀 Featured Projects
 
 | Project | What it does | Stack | |
 |---|---|---|---|
@@ -48,14 +48,14 @@ My ideal software is calm: **nothing extra, nothing missing.**
   <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
-## Currently Exploring
+## 📖 Currently Exploring
 
 - Building AI Agents — LangChain, LangGraph, RAG pipelines
 - Python + FastAPI for backend AI services
 - LLM APIs, prompt engineering, Chroma vector store
 - Docker for containerized deployments
 
-## Tech Stack
+## 🧰 Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,java,spring,dotnet,cs&theme=dark" />
@@ -67,7 +67,7 @@ My ideal software is calm: **nothing extra, nothing missing.**
   <img src="assets/ayanokoji.png" width="420" alt="Ayanokoji" />
 </p>
 
-## GitHub Stats
+## 📈 GitHub Stats
 
 <p align="center">
   <picture>
@@ -86,7 +86,37 @@ My ideal software is calm: **nothing extra, nothing missing.**
   <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
-## Connect
+## ⏳ Activity Insights
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=chaitanyahoon&hide_border=true&background=0D1117&currStreakLabel=9EC3DF&ring=5B7A99&fire=9EC3DF&sideLabels=5B7A99&dates=A8B8C8&currStreakNum=E8EDF2&sideNums=E8EDF2" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chaitanyahoon&bg_color=0D1117&color=9EC3DF&point=5B7A99&line=3A4A5C&area=true&hide_border=true" width="100%" />
+</p>
+
+## 🥇 Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=chaitanyahoon&theme=darkhub&no-frame=true&row=1&margin-w=10&title_color=9EC3DF&bg_color=0D1117" />
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</p>
+
+## 🤝 Open to Collaborate
+
+I'm actively looking to contribute to interesting open source projects and collaborate with other developers. If you're building something in the **React / TypeScript / Spring Boot / AI Agents** space — or anything ambitious and purposeful — let's talk.
+
+<p align="center">
+  <a href="https://github.com/Chaitanyahoon?tab=repositories"><img src="https://img.shields.io/badge/Browse_My_Repos-1F2937?style=for-the-badge&logo=github&logoColor=9EC3DF"/></a>
+  <a href="https://chaitanyapatil.online/"><img src="https://img.shields.io/badge/View_Portfolio-5B7A99?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://planthesia.in"><img src="https://img.shields.io/badge/Planthesia_Studio-3A4A5C?style=for-the-badge&logo=firefox&logoColor=E8EDF2"/></a>
+</p>
+
+## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://discord.com/users/964173378896400425">
