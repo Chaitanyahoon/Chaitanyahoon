@@ -40,11 +40,22 @@ My ideal software is calm: **nothing extra, nothing missing.**
 
 ### FILE 02 — RECORD
 
-| Project | What it does | Stack | |
-|---|---|---|---|
-| **StreetBite** | Location-based vendor discovery, real-time menus, vendor dashboards, gamified community feed. 500+ vendors live. | Spring Boot · Next.js · MySQL · Firebase | [↗ live](https://streetbitego.vercel.app) |
-| **OpenJam** | Collaborative listening rooms — synced YouTube playback, shared queues, real-time chat. No account, just a link. | Socket.IO · FastAPI · Next.js · Python | [↗ live](https://openjam.fun) |
-| **respekt** | Published npm middleware catching API contract and schema drift before production. 59 Vitest tests and a CLI. | Node.js · Zod · Vitest · TypeScript | [↗ npm](https://www.npmjs.com/package/respekt) |
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://streetbitego.vercel.app"><img src="assets/card-streetbite.svg" width="270" alt="StreetBite case card" /></a>
+      <br/><sub><a href="https://streetbitego.vercel.app">↗ live</a> · <a href="https://github.com/Chaitanyahoon/StreetBite">code</a></sub>
+    </td>
+    <td align="center">
+      <a href="https://openjam.fun"><img src="assets/card-openjam.svg" width="270" alt="OpenJam case card" /></a>
+      <br/><sub><a href="https://openjam.fun">↗ live</a></sub>
+    </td>
+    <td align="center">
+      <a href="https://www.npmjs.com/package/respekt"><img src="assets/card-respekt.svg" width="270" alt="respekt case card" /></a>
+      <br/><sub><a href="https://www.npmjs.com/package/respekt">↗ npm</a> · <a href="https://github.com/Chaitanyahoon/respekt">code</a></sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/Chaitanyahoon?tab=repositories"><img src="https://img.shields.io/badge/See_All_9%2B_Projects-1F2937?style=for-the-badge&logo=github&logoColor=9EC3DF"/></a>
