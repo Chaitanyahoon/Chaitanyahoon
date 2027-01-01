@@ -24,12 +24,11 @@
 | **Name** | Chaitanya Patil |
 | **Role** | Full-stack developer |
 | **Base** | Pune, Maharashtra |
-| **Affiliation** | Founder, [Planthesia](https://planthesia.in) |
 | **Record** | 2 internships · 9+ shipped projects |
 | **Direction** | AI agents — LangChain, LangGraph, RAG, FastAPI |
 | **Status** | Open to full-time roles & collaborations |
 
-Fresher full-stack developer with a live agency. My ideal software is calm: **nothing extra, nothing missing.**
+My ideal software is calm: **nothing extra, nothing missing.**
 
     </td>
   </tr>
@@ -100,10 +99,6 @@ Fresher full-stack developer with a live agency. My ideal software is calm: **no
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=chaitanyahoon&bg_color=0D1117&color=9EC3DF&point=5B7A99&line=3A4A5C&area=true&hide_border=true" width="100%" />
-</p>
-
-<p align="center">
-  <img src="assets/ayanokoji.png" width="380" alt="Ayanokoji" />
 </p>
 
 <p align="center">
