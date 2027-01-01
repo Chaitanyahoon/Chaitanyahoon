@@ -11,7 +11,7 @@
 <table>
   <tr>
     <td width="38%" align="center">
-      <img src="assets/ayanokoji.gif" width="100%" alt="Ayanokoji" />
+      <img src="assets/ayanokoji-chess.gif" width="100%" alt="Ayanokoji" />
       <br/>
       <sub><code>SUBJECT · OBSERVED</code></sub>
     </td>
@@ -80,18 +80,27 @@ My ideal software is calm: **nothing extra, nothing missing.**
 
 ### FILE 04 — EVIDENCE
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=chaitanyahoon&show_icons=true&hide_border=true&title_color=9EC3DF&icon_color=9EC3DF&text_color=A8B8C8&bg_color=0D1117&rank_icon=github" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=chaitanyahoon&show_icons=true&hide_border=true&title_color=5B7A99&icon_color=5B7A99&text_color=1B2735&bg_color=E8EDF2&rank_icon=github" />
-    <img width="51%" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=chaitanyahoon&show_icons=true&hide_border=true&title_color=9EC3DF&icon_color=9EC3DF&text_color=A8B8C8&bg_color=0D1117&rank_icon=github" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=chaitanyahoon&layout=compact&hide_border=true&title_color=9EC3DF&text_color=A8B8C8&bg_color=0D1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=chaitanyahoon&layout=compact&hide_border=true&title_color=5B7A99&text_color=1B2735&bg_color=E8EDF2" />
-    <img width="39%" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=chaitanyahoon&layout=compact&hide_border=true&title_color=9EC3DF&text_color=A8B8C8&bg_color=0D1117" />
-  </picture>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=chaitanyahoon&show_icons=true&hide_border=true&title_color=9EC3DF&icon_color=9EC3DF&text_color=A8B8C8&bg_color=0D1117&rank_icon=github" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=chaitanyahoon&show_icons=true&hide_border=true&title_color=5B7A99&icon_color=5B7A99&text_color=1B2735&bg_color=E8EDF2&rank_icon=github" />
+        <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=chaitanyahoon&show_icons=true&hide_border=true&title_color=9EC3DF&icon_color=9EC3DF&text_color=A8B8C8&bg_color=0D1117&rank_icon=github" />
+      </picture>
+    </td>
+    <td align="center" valign="middle">
+      <img src="assets/space.svg" width="110" alt="Constellation" />
+    </td>
+    <td align="center" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=chaitanyahoon&layout=compact&hide_border=true&title_color=9EC3DF&text_color=A8B8C8&bg_color=0D1117" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=chaitanyahoon&layout=compact&hide_border=true&title_color=5B7A99&text_color=1B2735&bg_color=E8EDF2" />
+        <img alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=chaitanyahoon&layout=compact&hide_border=true&title_color=9EC3DF&text_color=A8B8C8&bg_color=0D1117" />
+      </picture>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=chaitanyahoon&hide_border=true&background=0D1117&currStreakLabel=9EC3DF&ring=5B7A99&fire=9EC3DF&sideLabels=5B7A99&dates=A8B8C8&currStreakNum=E8EDF2&sideNums=E8EDF2" />
