@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0F16"/><stop offset="0.6" stop-color="#111A2B"/><stop offset="1" stop-color="#0D1420"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9EC3DF" stop-opacity="0"/><stop offset="0.5" stop-color="#9EC3DF" stop-opacity="0.14"/><stop offset="1" stop-color="#9EC3DF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="840" height="240" fill="url(#bg)"/>
+  <g stroke="#233852" stroke-width="1" opacity="0.55">
+    <path d="M0 60H840M0 120H840M0 180H840M140 0V240M280 0V240M420 0V240M560 0V240M700 0V240"/>
+  </g>
+  <rect x="18" y="18" width="804" height="204" fill="none" stroke="#3A4A5C" stroke-width="1"/>
+  <rect x="0" y="-40" width="840" height="40" fill="url(#scan)">
+    <animate attributeName="y" values="-40;240" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="48" y="58" font-family="monospace" font-size="13" letter-spacing="4" fill="#5B7A99">WHITE ROOM · SUBJECT FILE · NO. 001</text>
+  <text x="46" y="118" font-family="Georgia, serif" font-size="52" letter-spacing="6" fill="#E8EDF2">CHAITANYA PATIL</text>
+  <rect x="48" y="136" width="120" height="2" fill="#9EC3DF"/>
+  <text x="48" y="168" font-family="monospace" font-size="15" letter-spacing="2" fill="#A8B8C8">FULL-STACK DEVELOPER · PUNE · FOUNDER, PLANTHESIA</text>
+  <text x="48" y="196" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#9EC3DF">Nothing extra. Nothing missing.</text>
+  <text x="792" y="58" text-anchor="end" font-family="monospace" font-size="13" letter-spacing="3" fill="#5B7A99">CLASS D</text>
+  <circle cx="776" cy="180" r="4" fill="#9EC3DF">
+    <animate attributeName="opacity" values="1;0.15;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="762" y="185" text-anchor="end" font-family="monospace" font-size="12" letter-spacing="2" fill="#A8B8C8">OBSERVED</text>
+</svg>
