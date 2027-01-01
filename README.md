@@ -92,6 +92,8 @@ My ideal software is calm: **nothing extra, nothing missing.**
 
 ### FILE 04 — EVIDENCE
 
+<p align="center"><sub>Observed, not claimed.</sub></p>
+
 <table align="center">
   <tr>
     <td align="center" valign="middle">
@@ -128,19 +130,26 @@ My ideal software is calm: **nothing extra, nothing missing.**
 
 ### FILE 05 — CONTACT
 
-<p align="center">
-  <a href="https://discord.com/users/964173378896400425">
-    <img src="https://discord.c99.nl/widget/theme-3/964173378896400425.png" width="360" alt="Discord" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://discord.com/users/964173378896400425">
+        <img src="https://discord.c99.nl/widget/theme-3/964173378896400425.png" width="340" alt="Discord" />
+      </a>
+      <br/><sub>Fastest channel. Say the problem plainly.</sub>
+    </td>
+    <td valign="middle">
 
-<p align="center">
-  <a href="mailto:chaitanyapatil700@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=9EC3DF"/></a>
-  <a href="https://linkedin.com/in/chaitanyapatil700"><img src="https://img.shields.io/badge/LinkedIn-1F2937?style=for-the-badge&logo=linkedin&logoColor=9EC3DF"/></a>
-  <a href="https://instagram.com/chaitanyahoon"><img src="https://img.shields.io/badge/Instagram-1F2937?style=for-the-badge&logo=instagram&logoColor=9EC3DF"/></a>
-  <a href="https://chaitanyapatil.online/"><img src="https://img.shields.io/badge/Portfolio-1F2937?style=for-the-badge&logo=vercel&logoColor=9EC3DF"/></a>
-  <a href="https://planthesia.in"><img src="https://img.shields.io/badge/Planthesia-1F2937?style=for-the-badge&logo=firefox&logoColor=9EC3DF"/></a>
-</p>
+| Channel | |
+|---|---|
+| **Email** | [chaitanyapatil700@gmail.com](mailto:chaitanyapatil700@gmail.com) |
+| **LinkedIn** | [in/chaitanyapatil700](https://linkedin.com/in/chaitanyapatil700) |
+| **Portfolio** | [chaitanyapatil.online](https://chaitanyapatil.online) |
+| **Instagram** | [@chaitanyahoon](https://instagram.com/chaitanyahoon) |
+
+    </td>
+  </tr>
+</table>
 
 <blockquote align="center">
   "Precision is poetry — just written in code."
