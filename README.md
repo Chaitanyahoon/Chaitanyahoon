@@ -8,7 +8,7 @@
 <table>
   <tr>
     <td width="38%" align="center">
-      <img src="assets/ayanokoji-chess.gif" width="100%" alt="Ayanokoji" />
+      <img src="assets/ayanokoji-chess-loop.gif" width="100%" alt="Ayanokoji" />
       <br/>
       <sub><code>SUBJECT · OBSERVED</code></sub>
     </td>
