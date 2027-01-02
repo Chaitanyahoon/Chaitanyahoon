@@ -1,7 +1,7 @@
 <!-- Chaitanya Patil — White Room Subject File -->
 
 <p align="center">
-  <img src="assets/hero-cinematic.png" width="100%" alt="Chaitanya Patil — White Room Subject File" />
+  <img src="assets/hero-rain.gif" width="100%" alt="Chaitanya Patil — White Room Subject File" />
 </p>
 
 
