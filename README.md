@@ -40,15 +40,15 @@ My ideal software is calm: **nothing extra, nothing missing.**
 <table align="center">
   <tr>
     <td align="center">
-      <a href="https://streetbitego.vercel.app"><img src="assets/card-streetbite.svg" width="270" alt="StreetBite case card" /></a>
+      <a href="https://streetbitego.vercel.app"><img src="assets/card2-streetbite.svg" width="270" alt="StreetBite case card" /></a>
       <br/><sub><a href="https://streetbitego.vercel.app">↗ live</a> · <a href="https://github.com/Chaitanyahoon/StreetBite">code</a></sub>
 </td>
     <td align="center">
-      <a href="https://openjam.fun"><img src="assets/card-openjam.svg" width="270" alt="OpenJam case card" /></a>
+      <a href="https://openjam.fun"><img src="assets/card2-openjam.svg" width="270" alt="OpenJam case card" /></a>
       <br/><sub><a href="https://openjam.fun">↗ live</a></sub>
 </td>
     <td align="center">
-      <a href="https://www.npmjs.com/package/respekt"><img src="assets/card-respekt.svg" width="270" alt="respekt case card" /></a>
+      <a href="https://www.npmjs.com/package/respekt"><img src="assets/card2-respekt.svg" width="270" alt="respekt case card" /></a>
       <br/><sub><a href="https://www.npmjs.com/package/respekt">↗ npm</a> · <a href="https://github.com/Chaitanyahoon/respekt">code</a></sub>
 </td>
   </tr>
